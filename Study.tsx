@@ -17,7 +17,7 @@ const cases = {
   },
   offstack: {
     name:'Offstack', title:'Your article deserves a life beyond the publish button.',
-    summary:'Offstack turns a Substack article into promotional hooks, social copy and visuals for Pinterest, Instagram, Substack Notes and X.',
+    summary:'Offstack turns a Substack article into promotional hooks, social copy and visuals for sharing across channels, including LinkedIn, Instagram, X, Pinterest and Substack Notes.',
     facts:[['Built during','Lovable SheBuilds: Learning Edition'],['For','Creators who publish on Substack'],['Workflow','Article → Hooks → Distribution kit']],
     link:'https://offstack.lovable.app/', action:'Visit Offstack'
   }
@@ -51,7 +51,6 @@ function Context(){
     </section>
     <section id="walkthrough"><h2>One customer, three conversations</h2>
       <p>Follow a logistics customer from a missed deadline through an escalation and recovery.</p>
-      <aside><b>About the demo</b> The conversations are fictional and the AI outputs are simulated. Review decisions and commitment tracking work and persist. The separate live Groq integration is implemented. Its analysis quality hasn’t been evaluated yet.</aside>
       {moments.map(([title,body],i)=><div className="moment" key={title}><h3><i>0{i+1}</i>{title}</h3><p>{body}</p></div>)}
     </section>
     <section id="ai"><h2>AI proposes. The user confirms.</h2>
@@ -77,15 +76,17 @@ const hooks=['The real fantasy was the apartment','Nobody asked how she paid ren
 function Offstack(){
   return <>
     <section><h2>The work that starts after publishing</h2>
-      <p>Writing Coffee & Reads gave me a reason to think about what happens after an article goes live.</p>
+      <p>Creating my Substack publication gave me a reason to think about what happens after an article goes live.</p>
       <p>For each channel, I still need an angle, a caption and a visual. The ideas are already in the essay. I built Offstack to give writers a starting point for sharing them.</p>
     </section>
-    <section><h2>One article, several reasons to read it</h2>
-      <p>A piece about 2000s romcom heroines could draw someone in through the apartments, the improbable finances or the careers. These three hooks from Offstack’s homepage each offer a different way into the same story.</p>
+    <section><h2>One article, several ways to promote it</h2>
+      <p>After publishing an article, a writer can promote it through different ideas within the piece. Each angle gives potential readers a different reason to click through and read the full article. Offstack helps turn those angles into hooks: short opening lines for promotional posts.</p>
+      <p>For example, an article about 2000s romcom heroines might explore their dream apartments, their unrealistic finances and their career ambitions. The examples on Offstack’s homepage show how each theme can become a hook for sharing that same article:</p>
       <div className="quotes">{hooks.map((hook,i)=><blockquote key={hook}><small>{['Apartments','Money','Ambition'][i]}</small>“{hook}”</blockquote>)}</div>
-      <p>Writers can compare the angles and choose one that keeps the article’s perspective intact.</p>
+      <p>A post about the apartments could appeal to readers drawn to the films’ settings, while a post about rent could spark curiosity about how those lifestyles added up. Writers can choose the angle that suits their audience, then adapt it for each channel while staying true to the original article.</p>
     </section>
     <section id="workflow"><h2>From article to distribution kit</h2>
+      <p>The distribution kit brings together copy and visuals for promoting the article across channels such as LinkedIn, Instagram, X, Pinterest and Substack Notes. Writers can use different hooks across those posts, with the wording and presentation adapted to each channel.</p>
       <Rows numbered items={[
         ['Add the article','Paste a Substack link or the article text to start with the writer’s own ideas.'],
         ['Choose the hooks','Compare suggested angles and select the introduction that best represents the piece.'],
